@@ -1,0 +1,14 @@
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\bin\Debug\net10.0\ParsingEnumsAssignment.exe
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\bin\Debug\net10.0\ParsingEnumsAssignment.deps.json
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\bin\Debug\net10.0\ParsingEnumsAssignment.runtimeconfig.json
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\bin\Debug\net10.0\ParsingEnumsAssignment.dll
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\bin\Debug\net10.0\ParsingEnumsAssignment.pdb
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.AssemblyInfoInputs.cache
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.AssemblyInfo.cs
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.csproj.CoreCompileInputs.cache
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.dll
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\refint\ParsingEnumsAssignment.dll
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.pdb
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ParsingEnumsAssignment.genruntimeconfig.cache
+C:\Users\taiya\OneDrive\Documents\GitHub\ParsingEnumsAssignment\obj\Debug\net10.0\ref\ParsingEnumsAssignment.dll
